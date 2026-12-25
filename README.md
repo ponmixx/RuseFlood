@@ -20,8 +20,8 @@ The Halo names and paint are optional: untick them in the launcher and click **A
 ## The Flood
 
 It rises from one supply depot per player (AI included), picked so everyone is about the same distance
-away, and every player gets the same number of squads. All of its squads are revealed to everyone at all
-times. It starts with small, weak forms and adds new ones as the match goes on:
+away, and every player gets the same number of squads. It starts with small, weak forms and adds new ones
+as the match goes on:
 
 | Time | New form |
 | --- | --- |
@@ -40,8 +40,7 @@ Ground units that get infected rise again on the Flood's side. Tanks come back a
 
 - A time limit of 40 minutes or more (or none) gives the full match: the Flood arrives at 6:00, flows
   steadily by 15:00, overwhelms at 20:00, and the boss rises at 30:00.
-- Version 0.5.0 is new and hasn't been tested much in real matches yet. With everything revealed, big swarms
-  may slow the game down.
+- These Flood types are new and haven't been tested much in real matches yet. Big swarms may slow the game down.
 - Uninstall before playing online with people who don't have the mod.
 
 This is an unofficial fan project. It is not connected to or endorsed by the makers of R.U.S.E. or Halo.
