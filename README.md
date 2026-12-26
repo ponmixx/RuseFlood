@@ -37,6 +37,23 @@ as the match goes on:
 
 Ground units that get infected rise again on the Flood's side. Tanks come back as themselves, guns included.
 
+## VR mode
+
+Pick **VR mode** in the launcher to stand at the war-room table with your headset and controllers. It works in
+the Flood modes and the rest of the game.
+
+1. Close the game and pick **VR mode**.
+2. Connect the headset and start SteamVR.
+3. Click **Play in VR**. **VR controls** lists every button.
+
+**Use Flat mode for online matches.** VR mode changes the game while it runs, and Steam lists R.U.S.E. with Valve
+Anti-Cheat. Playing online in VR is untested, and nobody can promise it won't get an account banned. Flat mode takes
+the VR file out of the game folder completely.
+
+- The picture is as sharp as the game's own resolution, so set it to your monitor's highest one.
+- The build menu on your hand needs a 16:9 resolution (1920x1080, 2560x1440, 3840x2160). Otherwise use the same
+  menu on the big panel.
+- VR mode is new and has had little play in real headsets so far. It uses OpenVR by Valve; the licence is installed with it.
 ## Good to know
 
 - A time limit of 40 minutes or more (or none) gives the full match: the Flood arrives at 6:00, flows
