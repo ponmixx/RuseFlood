@@ -15,7 +15,8 @@ between the players and swarms everyone:
 When a new version is out, the launcher shows an **Update now** button. **Uninstall** restores the
 original game files. Everyone in an online match needs the same version.
 
-The Halo names and paint are optional: untick them in the launcher and click **Apply**.
+The Halo paint, faction names and building names are optional: untick them in the launcher and click **Apply**.
+Units always keep their normal R.U.S.E. names.
 
 ## The Flood
 
