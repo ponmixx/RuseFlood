@@ -46,10 +46,13 @@ It also has a few ways to surprise you:
   with infantry and the hive is gone.
 - **Breakouts:** from 11:30 on it goes quiet every few minutes, then rushes your weakest side. Guess where.
 - **Nests:** from 13:30 on they open at supply depots outside your lines and make more Flood until you destroy them.
-- **Berserk:** from 10:00 on hundreds of squads can pour out of the ground at any moment. When, where and how many is
-  random every match.
+- **Berserk:** from 10:00 on hundreds of squads can pour out of the ground, at most once every 10 minutes. When, where
+  and how many is random every match.
 - **Vines:** the Flood infects the map. Vines creep after the swarm and end where its squads died. They are only looks
   and don't hurt or block anything.
+
+**Your headquarters:** breakouts, berserk crowds and nests can't claim anything around your main headquarters, as far as
+the second closest supply depot. Normal squads that walk there still can, so guard it.
 
 The infected bodies show when Italy, Germany or the USA is in the match.
 
@@ -87,7 +90,7 @@ the VR file out of the game folder completely.
 
 - A time limit of 40 minutes or more (or none) gives the full match: the Flood arrives at 6:00, flows
   steadily by 15:00, overwhelms at 20:00, and the boss rises at 30:00.
-- Much of this is new. Online matches with 0.7.6 haven't been tested yet, and neither has loading a
+- Much of this is new. Online matches with 0.7.7 haven't been tested yet, and neither has loading a
   saved game after restarting R.U.S.E. (loading during a match works).
 - Uninstall before playing online with people who don't have the mod.
 
