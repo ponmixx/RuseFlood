@@ -94,7 +94,7 @@ the VR file out of the game folder completely.
 
 ## Good to know
 
-- Players start with $2000.
+- Players start with $2000 in Flood matches and in matches with Frontier or Vesper.
 - A time limit of 40 minutes or more (or none) gives the full match: the Flood arrives at 6:00, flows
   steadily by 15:00, overwhelms at 20:00, and the boss rises at 30:00.
 - Much of this is new. Online matches with 0.7.8 haven't been tested yet, and neither has loading a
