@@ -5,21 +5,20 @@ between the players and swarms everyone, two new nations and a map:
 
 - **Flood PvE:** every player and AI is on one team against the Flood. Kill the final boss to win.
 - **Flood PvP:** you fight each other as usual while the Flood attacks everyone.
-- **Flood Berserk:** like PvE, with far bigger crowds bursting out of the middle of the map.
-- **Frontier and Vesper:** a normal battle without the Flood, with two new nations to pick from.
+- **Frontier** and **Vesper:** two new nations in the nation list, for every war mode.
 - **Flood Zone:** a map for up to 4 players.
 
 ## Install
 
 1. Download `RuseFlood-Launcher.exe` from the [latest release](https://github.com/ponmixx/RuseFlood/releases/latest).
 2. Close R.U.S.E. and open the launcher. It finds the game and installs the mod.
-3. Click **Play**, then set **War mode** to one of the modes above in Battles or a private match.
+3. Click **Play**, then set **War mode** to **Flood PvE** or **Flood PvP** in Battles or a private match.
 
 When a new version is out, the launcher shows an **Update now** button. **Uninstall** restores the
 original game files. Everyone in an online match needs the same version.
 
-The Halo paint, faction names and building names are optional: untick them in the launcher and click **Apply**.
-Units always keep their normal R.U.S.E. names.
+The Halo paint is optional: untick it in the launcher and click **Apply**. Nations, units and buildings always keep
+their normal R.U.S.E. names.
 
 ## The Flood
 
@@ -36,29 +35,33 @@ as the match goes on:
 | 16:00 | Bursters: blow up on contact or when shot, and infect everyone nearby |
 | 18:00 | Hatchers: keep making small Flood until you kill them |
 | 20:00 | Juggernauts: one per player, then another every 3 minutes |
-| 30:00 | The Proto-Gravemind, the final boss |
+| 30:00 | The Hive Titan, the final boss |
 
 Ground units that get infected rise again on the Flood's side. Tanks come back as themselves, guns included.
 
 It also has a few ways to surprise you:
 
-- **Hives:** a building the Flood captures turns into a hive that slams the ground around it. One slam in ten is a
-  toxic cloud with spore pods instead. Take the building back with infantry and the hive is gone.
+- **Hives:** a hive takes root on every building the Flood captures. It spreads after 15 seconds, is fully grown after
+  45, and slams the ground around it. One slam in ten is a toxic cloud with spore pods instead. Take the building back
+  with infantry and the hive is gone.
 - **Breakouts:** from 11:30 on it goes quiet every few minutes, then rushes your weakest side. Guess where.
 - **Nests:** from 13:30 on they open at supply depots outside your lines and make more Flood until you destroy them.
-- **Dumps:** from 10:00 on a crowd can pour out of the middle of the map at any moment.
+- **Berserk:** from 10:00 on hundreds of squads can pour out of the ground at any moment. When, where and how many is
+  random every match.
+- **Vines:** the Flood infects the map. Vines creep after the swarm and end where its squads died. They are only looks
+  and don't hurt or block anything.
 
 The infected bodies show when Italy, Germany or the USA is in the match.
 
 ## Frontier and Vesper
 
-Two separate nations, each with its own headquarters, buildings, vehicles, fighter and infantry.
+Two separate nations, each with its own headquarters, buildings, defenses, vehicles, planes and infantry.
 
-- **Frontier** is the armored, military side. Pick the **USA** to play it.
-- **Vesper** is the alien side, with hovering hulls and a three-legged heavy. Pick **Germany** to play it.
+- **Frontier** is the armored, military side: wheels, tracks and concrete.
+- **Vesper** is the alien side, with hovering hulls and a three-legged heavy.
 
-Set **War mode** to **Frontier and Vesper** first. The lobby still shows the two flags, because the game's own nation
-list can't grow. Every other nation is in that mode too and plays as always, and computer players can use the new ones.
+Pick them in the lobby like any other nation, for yourself or for a computer player, in every war mode. If you join
+somebody else's lobby, pick them again each time. Ranked and quick matches don't have them.
 
 Their units are as strong as the normal units they were built from, and the build menu still shows those pictures.
 
@@ -84,7 +87,7 @@ the VR file out of the game folder completely.
 
 - A time limit of 40 minutes or more (or none) gives the full match: the Flood arrives at 6:00, flows
   steadily by 15:00, overwhelms at 20:00, and the boss rises at 30:00.
-- Much of this is new in 0.7.0. Online matches with it haven't been tested yet, and neither has loading a
+- Much of this is new. Online matches with 0.7.6 haven't been tested yet, and neither has loading a
   saved game after restarting R.U.S.E. (loading during a match works).
 - Uninstall before playing online with people who don't have the mod.
 
