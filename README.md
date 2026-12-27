@@ -65,14 +65,17 @@ The infected bodies show when Italy, Germany or the USA is in the match.
 Two separate nations, each with its own headquarters, buildings, defenses, vehicles, planes and infantry.
 
 - **Frontier** is the armored, military side: wheels, tracks and concrete.
-- **Vesper** is the alien side, with hovering hulls and a three-legged heavy.
+- **Vesper** is the alien side: hovering hulls, legs and horns. It fires plasma.
 
-Both can build forward bases, and clicking a building opens its build tab. Vesper fires plasma.
+Both have every kind of building the other nations have, prototype and forward bases included, and about as many units
+in each. They have no paratroopers and no towed guns. Clicking a building opens its build tab, and every unit and
+building has its own picture there.
 
 Pick them in the lobby like any other nation, for yourself or for a computer player, in every war mode. If you join
 somebody else's lobby, pick them again each time. Ranked and quick matches don't have them.
 
-Their units are as strong as the normal units they were built from, and the build menu still shows those pictures.
+Their units are as strong as the normal units they were built from. Only Frontier's Rail Gun is a weapon no
+other nation has: it outranges every tank gun and goes through all armor, but fires only every 9 seconds.
 
 ## VR mode
 
@@ -97,7 +100,7 @@ the VR file out of the game folder completely.
 - Players start with $2000 in Flood matches and in matches with Frontier or Vesper.
 - A time limit of 40 minutes or more (or none) gives the full match: the Flood arrives at 6:00, flows
   steadily by 15:00, overwhelms at 20:00, and the boss rises at 30:00.
-- Much of this is new. Online matches with 0.7.8 haven't been tested yet, and neither has loading a
+- Much of this is new. Online matches with 0.8.0 haven't been tested yet, and neither has loading a
   saved game after restarting R.U.S.E. (loading during a match works).
 - Uninstall before playing online with people who don't have the mod.
 
