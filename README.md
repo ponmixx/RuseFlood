@@ -51,8 +51,12 @@ It also has a few ways to surprise you:
 - **Vines:** the Flood infects the map. Vines creep after the swarm and end where its squads died. They are only looks
   and don't hurt or block anything.
 
-**Your headquarters:** breakouts, berserk crowds and nests can't claim anything around your main headquarters, as far as
-the second closest supply depot. Normal squads that walk there still can, so guard it.
+**Your headquarters:** breakouts and berserk crowds can't claim anything around your main headquarters, as far as the
+second closest supply depot, and no nest opens at the three closest ones. Normal squads that walk there still can claim
+buildings, so guard it.
+
+**Your bombers:** bombers and fighter-bombers that circle attack Flood crowds they can see near them on their own. Send
+them up once; your own orders always come first.
 
 The infected bodies show when Italy, Germany or the USA is in the match.
 
@@ -62,6 +66,8 @@ Two separate nations, each with its own headquarters, buildings, defenses, vehic
 
 - **Frontier** is the armored, military side: wheels, tracks and concrete.
 - **Vesper** is the alien side, with hovering hulls and a three-legged heavy.
+
+Both can build forward bases, and clicking a building opens its build tab. Vesper fires plasma.
 
 Pick them in the lobby like any other nation, for yourself or for a computer player, in every war mode. If you join
 somebody else's lobby, pick them again each time. Ranked and quick matches don't have them.
@@ -88,9 +94,10 @@ the VR file out of the game folder completely.
 
 ## Good to know
 
+- Players start with $2000.
 - A time limit of 40 minutes or more (or none) gives the full match: the Flood arrives at 6:00, flows
   steadily by 15:00, overwhelms at 20:00, and the boss rises at 30:00.
-- Much of this is new. Online matches with 0.7.7 haven't been tested yet, and neither has loading a
+- Much of this is new. Online matches with 0.7.8 haven't been tested yet, and neither has loading a
   saved game after restarting R.U.S.E. (loading during a match works).
 - Uninstall before playing online with people who don't have the mod.
 
