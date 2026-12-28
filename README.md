@@ -38,17 +38,17 @@ as the match goes on:
 | 16:00 | Bursters: blow up on contact or when shot, and infect everyone nearby |
 | 18:00 | Hatchers: keep making small Flood until you kill them |
 | 20:00 | Juggernauts: one per player, then another every 3 minutes |
-| 30:00 | The Hive Titan, the final boss. It gets back up until you have brought it down 12 times. The cloud around it turns your units into Flood; a red circle shows how far it reaches |
+| 60:00 | The Hive Titan, the final boss. It gets back up until you have brought it down 12 times. The cloud around it turns your units into Flood; a red circle shows how far it reaches |
 
 Ground units that get infected rise again on the Flood's side. Tanks come back as themselves, guns included.
 
 It also has a few ways to surprise you:
 
 - **Towns:** it takes the Mayor's House of a town, overgrows the streets and houses, and makes squads there. Take the
-  house back with infantry and you get $2,000.
+  house back with infantry and you get $2,000, and the fire goes through the streets until the town is clean.
 - **Hives:** a hive takes root on every building the Flood captures. It spreads after 15 seconds, is fully grown after
   45, and slams the ground around it. One slam in ten is a toxic cloud with spore pods instead. Take the building back
-  with infantry and the hive is gone.
+  with infantry and your soldiers burn the hive off.
 - **Breakouts:** from 11:30 on it goes quiet every few minutes, then rushes your weakest side. Guess where.
 - **Nests:** from 13:30 on they open at supply depots outside your lines and make more Flood until you destroy them.
 - **Berserk:** from 10:00 on hundreds of squads can pour out of the ground, at most once every 10 minutes. When, where
@@ -56,7 +56,8 @@ It also has a few ways to surprise you:
 - **Vines:** the Flood infects the map. Vines creep after the swarm and end where its squads died. They are only looks
   and don't hurt or block anything.
 
-With more players the swarm is a little faster and tougher between 10:00 and 20:00.
+The Flood grows stronger every 10 minutes, five times until the Hive Titan rises: more squads, and tougher ones. With more
+players the swarm is also a little faster and tougher between 10:00 and 20:00.
 
 **Your headquarters:** breakouts and berserk crowds can't claim anything around your main headquarters, as far as the
 second closest supply depot, and no nest opens at the three closest ones. Normal squads that walk there still can claim
@@ -72,7 +73,8 @@ The infected bodies show when Italy, Germany or the USA is in the match.
 - **Mayor's Houses:** every town with a name has one, and at first it belongs to nobody. Infantry that stays
   near it for 5 seconds takes it, as long as no Flood and no enemy infantry is there. It pays you what one supply depot
   brings for as long as you hold it, and nothing can destroy it.
-- **Administration buildings** pay their owner in full in team games, and more and more from 10:00 on.
+- **Administration buildings** pay their owner in full in team games. From 10:00 on they pay more every minute, up to
+  twice as much at 30:00.
 
 ## If somebody crashes online
 
@@ -120,10 +122,11 @@ the VR file out of the game folder completely.
 
 - Players start with $2000 in Flood matches and in matches with Frontier or Vesper.
 - The lobby's score limit does not count in PvE: only the Hive Titan decides the match, or the clock.
-- A time limit of 40 minutes or more (or none) gives the full match: the Flood arrives at 6:00, flows
-  steadily by 15:00, overwhelms at 20:00, and the boss rises at 30:00.
-- Much of this is new. Online matches with 0.9.0 or later haven't been tested yet, and neither has carrying on after a crash
-  with several real PCs or loading a saved game after restarting R.U.S.E. (loading during a match works).
+- **No Limit** as the time limit gives the full match: the Flood arrives at 6:00, flows steadily by 15:00,
+  overwhelms at 20:00, and the Hive Titan rises at 60:00. With a limit it rises after three quarters of it: at 45:00 with
+  60 minutes, at 30:00 with 40.
+- Much of this is new. Version 0.9.3 has only been played in practice matches so far, not online. Carrying on after a crash
+  with several real PCs and loading a saved game after restarting R.U.S.E. are untested too (loading during a match works).
 - Installing needs about 4 GB of free memory for a few seconds.
 - Uninstall before playing online with people who don't have the mod.
 
