@@ -14,8 +14,9 @@ between the players and swarms everyone, two new nations and a map:
 2. Close R.U.S.E. and open the launcher. It finds the game and installs the mod.
 3. Click **Play**, then set **War mode** to **Flood PvE** or **Flood PvP** in Battles or a private match.
 
-When a new version is out, the launcher shows an **Update now** button. **Uninstall** restores the
-original game files. Everyone in an online match needs the same version.
+The launcher updates itself and the game when you open it, and **Play** stays locked until that is done (from 0.9.0 on; older
+launchers show an **Update now** button). Start the game from the launcher, because Steam starts whatever version is
+installed. Everyone in an online match needs the same version. **Uninstall** restores the original game files.
 
 The Halo paint is optional: untick it in the launcher and click **Apply**. Nations, units and buildings always keep
 their normal R.U.S.E. names.
@@ -29,27 +30,33 @@ as the match goes on:
 | Time | New form |
 | --- | --- |
 | 6:00 | Infection Forms: small, fast and weak |
-| 8:00 | Runners: very fast, but die easily |
+| 8:00 | Runners: very fast, but die easily. From here on the Flood can infect towns |
 | 10:00 | Carrier Forms burst into more Flood, Tank Forms soak up fire |
+| 12:00 | Vehicle Infectors: crawl up to a tank or gun and take it over |
 | 13:00 | Spitters: hang back and shoot |
+| 15:00 | Air Infectors: take planes that fly past them |
 | 16:00 | Bursters: blow up on contact or when shot, and infect everyone nearby |
 | 18:00 | Hatchers: keep making small Flood until you kill them |
 | 20:00 | Juggernauts: one per player, then another every 3 minutes |
-| 30:00 | The Hive Titan, the final boss |
+| 30:00 | The Hive Titan, the final boss. The cloud around it turns your units into Flood |
 
 Ground units that get infected rise again on the Flood's side. Tanks come back as themselves, guns included.
 
 It also has a few ways to surprise you:
 
+- **Towns:** it takes the Mayor's House of a town, overgrows the streets and houses, and makes squads there. Take the
+  house back with infantry and you get $2,000.
 - **Hives:** a hive takes root on every building the Flood captures. It spreads after 15 seconds, is fully grown after
   45, and slams the ground around it. One slam in ten is a toxic cloud with spore pods instead. Take the building back
   with infantry and the hive is gone.
 - **Breakouts:** from 11:30 on it goes quiet every few minutes, then rushes your weakest side. Guess where.
 - **Nests:** from 13:30 on they open at supply depots outside your lines and make more Flood until you destroy them.
 - **Berserk:** from 10:00 on hundreds of squads can pour out of the ground, at most once every 10 minutes. When, where
-  and how many is random every match.
+  and how many is random every match. After 40:00 there is a 50% chance of it every 5 minutes.
 - **Vines:** the Flood infects the map. Vines creep after the swarm and end where its squads died. They are only looks
   and don't hurt or block anything.
+
+With more players the swarm is a little faster and tougher between 10:00 and 20:00.
 
 **Your headquarters:** breakouts and berserk crowds can't claim anything around your main headquarters, as far as the
 second closest supply depot, and no nest opens at the three closest ones. Normal squads that walk there still can claim
@@ -59,6 +66,20 @@ buildings, so guard it.
 them up once; your own orders always come first.
 
 The infected bodies show when Italy, Germany or the USA is in the match.
+
+## Towns and money
+
+- **Mayor's Houses:** every town with a name has one, and at first it belongs to nobody. Infantry that stays
+  near it for 5 seconds takes it, as long as no Flood and no enemy infantry is there. It pays you what one supply depot
+  brings for as long as you hold it, and nothing can destroy it.
+- **Administration buildings** pay their owner in full in team games, and more and more from 10:00 on.
+
+## If somebody crashes online
+
+The game lets nobody back into a running match, but you can carry on with a new one. Somebody who was still in the match
+leaves it but keeps the game open, and then the same people start the same map, war mode and time limit again. Everybody
+gets the worth of their army and buildings back in money, has 8 calm minutes to build, and then the clock jumps to where it
+was. Units, positions and research don't come back.
 
 ## Frontier and Vesper
 
@@ -100,8 +121,9 @@ the VR file out of the game folder completely.
 - Players start with $2000 in Flood matches and in matches with Frontier or Vesper.
 - A time limit of 40 minutes or more (or none) gives the full match: the Flood arrives at 6:00, flows
   steadily by 15:00, overwhelms at 20:00, and the boss rises at 30:00.
-- Much of this is new. Online matches with 0.8.0 haven't been tested yet, and neither has loading a
-  saved game after restarting R.U.S.E. (loading during a match works).
+- Much of this is new. Online matches with 0.9.0 haven't been tested yet, and neither has carrying on after a crash
+  with several real PCs or loading a saved game after restarting R.U.S.E. (loading during a match works).
+- Installing needs about 4 GB of free memory for a few seconds.
 - Uninstall before playing online with people who don't have the mod.
 
 This is an unofficial fan project. It is not connected to or endorsed by the makers of R.U.S.E. or Halo.
