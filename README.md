@@ -38,7 +38,7 @@ as the match goes on:
 | 16:00 | Bursters: blow up on contact or when shot, and infect everyone nearby |
 | 18:00 | Hatchers: keep making small Flood until you kill them |
 | 20:00 | Juggernauts: one per player, then another every 3 minutes |
-| 30:00 | The Hive Titan, the final boss. The cloud around it turns your units into Flood; a red circle shows how far it reaches |
+| 30:00 | The Hive Titan, the final boss. It gets back up until you have brought it down 12 times. The cloud around it turns your units into Flood; a red circle shows how far it reaches |
 
 Ground units that get infected rise again on the Flood's side. Tanks come back as themselves, guns included.
 
@@ -119,9 +119,10 @@ the VR file out of the game folder completely.
 ## Good to know
 
 - Players start with $2000 in Flood matches and in matches with Frontier or Vesper.
+- The lobby's score limit does not count in PvE: only the Hive Titan decides the match, or the clock.
 - A time limit of 40 minutes or more (or none) gives the full match: the Flood arrives at 6:00, flows
   steadily by 15:00, overwhelms at 20:00, and the boss rises at 30:00.
-- Much of this is new. Online matches with 0.9.0 or 0.9.1 haven't been tested yet, and neither has carrying on after a crash
+- Much of this is new. Online matches with 0.9.0 or later haven't been tested yet, and neither has carrying on after a crash
   with several real PCs or loading a saved game after restarting R.U.S.E. (loading during a match works).
 - Installing needs about 4 GB of free memory for a few seconds.
 - Uninstall before playing online with people who don't have the mod.
