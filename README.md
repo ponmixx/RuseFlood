@@ -3,7 +3,8 @@
 A fan-made mod for the Steam version of R.U.S.E. It adds game modes where the Flood rises
 between the players and swarms everyone, two new nations and a map:
 
-- **Flood PvE:** every player and AI is on one team against the Flood. Kill the final boss to win.
+- **Flood PvE:** every player and AI is on one team against the Flood. Kill the final boss and
+  everything it leaves behind to win. There is no time limit.
 - **Flood PvP:** you fight each other as usual while the Flood attacks everyone.
 - **Frontier** and **Vesper:** two new nations in the nation list, for every war mode.
 - **Flood Zone:** a map for up to 4 players.
@@ -38,7 +39,7 @@ as the match goes on:
 | 16:00 | Bursters: blow up on contact or when shot, and infect everyone nearby |
 | 18:00 | Hatchers: keep making small Flood until you kill them |
 | 20:00 | Juggernauts: one per player, then another every 3 minutes |
-| 60:00 | The Hive Titan, the final boss. It gets back up until you have brought it down 12 times. The cloud around it turns your units into Flood; a red circle shows how far it reaches |
+| 60:00 | The Hive Titan, the final boss. It gets back up until you have brought it down 12 times. The cloud around it turns your units into Flood; a red circle shows how far it reaches. Every third time it digs itself in and comes up somewhere else 20 seconds later |
 
 Ground units that get infected rise again on the Flood's side. Tanks come back as themselves, guns included.
 
@@ -59,6 +60,18 @@ It also has a few ways to surprise you:
 The Flood grows stronger every 10 minutes, five times until the Hive Titan rises: more squads, and tougher ones. With more
 players the swarm is also a little faster and tougher between 10:00 and 20:00.
 
+**The end:** when the Hive Titan is dead the swarm falls, but the Flood is not beaten. What is left of it hides at supply depots far from
+your units. Bring a unit within 1,800 metres of one, or a plane within 3,000, and it shows itself, with an orange ring on the
+map. Every hideout still standing after 5 minutes turns into a nest, and the Flood goes berserk there. The Flood is dead when all
+of them are gone.
+
+**Your trenches:** build two turrets with 100 to 1,000 metres of free ground between them (about 750 to 1,500 metres from one to the
+other, more for the big bunkers) and a trench is dug between them, from both ends to the middle. When it is done, infantry that
+stops next to it climbs in and fires over the sandbags, one squad for every 100 metres. In there it takes less than half the damage, and the Flood
+needs twice as long to infect it. Give a squad an order and it leaves, and stays
+out until it has been farther away and comes back. Squads hidden in a forest stay hidden and don't climb in. A turret can have
+two trenches.
+
 **Your headquarters:** breakouts and berserk crowds can't claim anything around your main headquarters, as far as the
 second closest supply depot, and no nest opens at the three closest ones. Normal squads that walk there still can claim
 buildings, so guard it.
@@ -67,6 +80,22 @@ buildings, so guard it.
 them up once; your own orders always come first.
 
 The infected bodies show when Italy, Germany or the USA is in the match.
+
+## Fortified cities
+
+Take the Mayor's House of a town, keep at least one squad or vehicle in the town, and your troops fortify it:
+
+| Held for | What stands | Damage your troops take inside |
+| --- | --- | --- |
+| 1 minute | Barricades and low walls | 85% |
+| 3 minutes | High stone walls with gates | 70% |
+| 6 minutes | Four towers | 60% |
+| 10 minutes | Eight towers | 50% |
+
+The Flood also infects troops inside the walls more slowly, needs a few seconds to get over them, and has to hold the town longer
+before it is infected. The towers fire at Flood within 600 metres, and at your rivals in PvP, as long as there are troops in the
+town. Without troops the walls stay, but nobody mans the towers. When the Flood takes the town, everything is wrecked and
+overgrown. Take it back, stay there, and it goes up again twice as fast. Your own troops can walk through the walls.
 
 ## Towns and money
 
@@ -121,11 +150,11 @@ the VR file out of the game folder completely.
 ## Good to know
 
 - Players start with $2000 in Flood matches and in matches with Frontier or Vesper.
-- The lobby's score limit does not count in PvE: only the Hive Titan decides the match, or the clock.
+- The lobby's score limit does not count in PvE: the match ends when the Flood is dead, or all of you are.
 - **No Limit** as the time limit gives the full match: the Flood arrives at 6:00, flows steadily by 15:00,
   overwhelms at 20:00, and the Hive Titan rises at 60:00. With a limit it rises after three quarters of it: at 45:00 with
-  60 minutes, at 30:00 with 40.
-- Much of this is new. Version 0.9.3 has only been played in practice matches so far, not online. Carrying on after a crash
+  60 minutes, at 30:00 with 40. In PvE that is all the limit does: no clock ends the match.
+- Much of this is new. Version 0.9.4 has only been played in practice matches so far, not online. Carrying on after a crash
   with several real PCs and loading a saved game after restarting R.U.S.E. are untested too (loading during a match works).
 - Installing needs about 4 GB of free memory for a few seconds.
 - Uninstall before playing online with people who don't have the mod.
