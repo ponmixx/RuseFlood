@@ -65,12 +65,17 @@ your units. Bring a unit within 1,800 metres of one, or a plane within 3,000, an
 map. Every hideout still standing after 5 minutes turns into a nest, and the Flood goes berserk there. The Flood is dead when all
 of them are gone.
 
-**Your trenches:** build two turrets with 100 to 1,000 metres of free ground between them (about 750 to 1,500 metres from one to the
-other, more for the big bunkers) and a trench is dug between them, from both ends to the middle. When it is done, infantry that
-stops next to it climbs in and fires over the sandbags, one squad for every 100 metres. In there it takes less than half the damage, and the Flood
-needs twice as long to infect it. Give a squad an order and it leaves, and stays
-out until it has been farther away and comes back. Squads hidden in a forest stay hidden and don't climb in. A turret can have
-two trenches.
+**Your trenches:** every turret you build is linked to the ones next to it by a trench, up to about 2 kilometres away. A row of
+turrets gets one long trench line, and a turret in the middle of others is a hub with up to six trenches. It is dug slowly, from both
+ends to the middle. Between turrets that stand close together the trench runs in a curve in front of them, because there is no room
+for troops in between. A turret built on a trench becomes a part of it. When it is done, infantry that stops next to it climbs in and
+fires over the sandbags, one squad for every 100 metres. In there it takes less than half the damage, and the Flood needs twice as
+long to infect it. Give a squad an order and it leaves, and stays out until it has been farther away and comes back. Squads hidden in
+a forest stay hidden and don't climb in. Trenches don't go through your bases or cross each other.
+
+**Turrets don't stop the Flood.** Squads on foot run past them to your troops and buildings. If enough of them get stuck between turrets that
+stand close together, one turret falls. So do your last turrets when you have nothing else left. Turrets thin the Flood out, but only
+troops hold the line.
 
 **Your headquarters:** breakouts and berserk crowds can't claim anything around your main headquarters, as far as the
 second closest supply depot, and no nest opens at the three closest ones. Normal squads that walk there still can claim
@@ -89,8 +94,11 @@ Take the Mayor's House of a town, keep at least one squad or vehicle in the town
 | --- | --- | --- |
 | 1 minute | Barricades and low walls | 85% |
 | 3 minutes | High stone walls with gates | 70% |
-| 6 minutes | Four towers | 60% |
-| 10 minutes | Eight towers | 50% |
+| 6 minutes | Half of the towers | 60% |
+| 10 minutes | All towers | 50% |
+
+On Strategists, the map for 8 players, the wall goes around the whole town and follows its outer houses, with a gate where a road goes
+through. A bigger town gets a longer wall and more towers, 12 to 16. On other maps it is a ring with 8 towers around the middle of the town.
 
 The Flood also infects troops inside the walls more slowly, needs a few seconds to get over them, and has to hold the town longer
 before it is infected. The towers fire at Flood within 600 metres, and at your rivals in PvP, as long as there are troops in the
@@ -154,7 +162,7 @@ the VR file out of the game folder completely.
 - **No Limit** as the time limit gives the full match: the Flood arrives at 6:00, flows steadily by 15:00,
   overwhelms at 20:00, and the Hive Titan rises at 60:00. With a limit it rises after three quarters of it: at 45:00 with
   60 minutes, at 30:00 with 40. In PvE that is all the limit does: no clock ends the match.
-- Much of this is new. Version 0.9.4 has only been played in practice matches so far, not online. Carrying on after a crash
+- Much of this is new. Version 0.9.5 has only been played in practice matches so far, not online. Carrying on after a crash
   with several real PCs and loading a saved game after restarting R.U.S.E. are untested too (loading during a match works).
 - Installing needs about 4 GB of free memory for a few seconds.
 - Uninstall before playing online with people who don't have the mod.
