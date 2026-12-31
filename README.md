@@ -108,10 +108,9 @@ overgrown. Take it back, stay there, and it goes up again twice as fast. Your ow
 ## Towns and money
 
 - **Mayor's Houses:** every town with a name has one, and at first it belongs to nobody. Infantry that stays
-  near it for 5 seconds takes it, as long as no Flood and no enemy infantry is there. It pays you what one supply depot
-  brings for as long as you hold it, and nothing can destroy it.
-- **Administration buildings** pay their owner in full in team games. From 10:00 on they pay more every minute, up to
-  twice as much at 30:00.
+  near it for 5 seconds takes it, as long as no Flood and no enemy infantry is there. It pays you $7 a minute
+  for as long as you hold it, and nothing can destroy it.
+- **Administration buildings** pay their owner in full in team games. The pay stays the same for the whole match.
 
 ## If somebody crashes online
 
@@ -119,6 +118,14 @@ The game lets nobody back into a running match, but you can carry on with a new 
 leaves it but keeps the game open, and then the same people start the same map, war mode and time limit again. Everybody
 gets the worth of their army and buildings back in money, has 8 calm minutes to build, and then the clock jumps to where it
 was. Units, positions and research don't come back.
+
+## If your screens show different matches
+
+Online, every PC works out the whole match by itself, so a match can split: you see the Flood in one place and your friend
+sees it somewhere else. From 0.9.6 on the PCs compare their match every 15 seconds and tell you on the screen with whom you
+are out of sync, since when, and what is different. To carry on, everybody leaves the match (the game calls it
+surrendering), keeps the game open and starts the same map, war mode and time limit with the same players again. That works
+from 10:00 on. A picture of the message helps to find the reason.
 
 ## Frontier and Vesper
 
@@ -162,7 +169,8 @@ the VR file out of the game folder completely.
 - **No Limit** as the time limit gives the full match: the Flood arrives at 6:00, flows steadily by 15:00,
   overwhelms at 20:00, and the Hive Titan rises at 60:00. With a limit it rises after three quarters of it: at 45:00 with
   60 minutes, at 30:00 with 40. In PvE that is all the limit does: no clock ends the match.
-- Much of this is new. Version 0.9.5 has only been played in practice matches so far, not online. Carrying on after a crash
+- Much of this is new. Version 0.9.6 has only been played in practice matches so far, not online. In 0.9.5 some
+  online matches split, and we don't know yet why. Carrying on after a crash
   with several real PCs and loading a saved game after restarting R.U.S.E. are untested too (loading during a match works).
 - Installing needs about 4 GB of free memory for a few seconds.
 - Uninstall before playing online with people who don't have the mod.
